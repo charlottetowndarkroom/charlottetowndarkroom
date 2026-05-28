@@ -1,10 +1,134 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>My Site</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charlottetown Darkroom</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello world</h1>
-  <p>This is my website.</p>
+
+<div class="grain"></div>
+
+<header class="hero">
+  <nav>
+    <img src="images/logo.png" alt="CDR Logo" class="logo">
+
+    <div class="nav-links">
+      <a href="#fundraiser">Fundraiser</a>
+      <a href="#newsletter">Newsletter</a>
+      <a href="#socials">Socials</a>
+    </div>
+  </nav>
+
+  <div class="hero-content">
+    <div class="hero-text">
+      <p class="label">Charlottetown Darkroom</p>
+
+      <h1>
+        A community<br>
+        darkroom in<br>
+        Charlottetown.
+      </h1>
+
+      <p class="intro">
+        Built by photographers, artists, and curious people.
+        A space for analogue photography, workshops,
+        experimentation, and shared learning.
+      </p>
+    </div>
+
+    <div class="hero-image">
+      <img src="images/hero.jpg" alt="Darkroom image placeholder">
+      <div class="tape"></div>
+    </div>
+  </div>
+</header>
+
+<section class="paper-section" id="fundraiser">
+  <div class="paper-grid">
+
+    <div>
+      <p class="label">Current Fundraiser</p>
+
+      <h2>Help Build Our Home</h2>
+
+      <p>
+        We are currently raising funds to support the growth of
+        Charlottetown Darkroom. Donations help us maintain equipment,
+        stock chemistry, host workshops, and create accessible community programming.
+      </p>
+
+      <p>
+        Every contribution helps us build a sustainable space for analogue photography on PEI.
+      </p>
+
+      <a class="button" href="#">
+        Donate & Learn More →
+      </a>
+    </div>
+
+    <div class="paper-image">
+      <img src="images/fundraiser.jpg" alt="Fundraiser image placeholder">
+    </div>
+
+  </div>
+</section>
+
+<section class="newsletter" id="newsletter">
+
+  <div class="newsletter-text">
+    <p class="label">Stay In The Loop</p>
+
+    <h3>Newsletter</h3>
+
+    <p>
+      Sign up for updates on workshops, community events,
+      open lab nights, and future projects.
+    </p>
+  </div>
+
+  <div class="newsletter-form">
+    <input type="email" placeholder="your email address">
+    <button>Sign Up</button>
+  </div>
+
+</section>
+
+<section class="socials" id="socials">
+
+  <p class="label">Follow Along</p>
+
+  <div class="social-grid">
+
+    <div class="social-card">
+      <img src="images/social-1.jpg" alt="Social image 1">
+      <a href="#">Instagram</a>
+    </div>
+
+    <div class="social-card">
+      <img src="images/social-2.jpg" alt="Social image 2">
+      <a href="#">Facebook</a>
+    </div>
+
+    <div class="social-card">
+      <img src="images/social-3.jpg" alt="Social image 3">
+      <a href="#">Newsletter</a>
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  <p>Charlottetown Darkroom</p>
+  <p>A community space for analogue photography.</p>
+</footer>
+
 </body>
 </html>
